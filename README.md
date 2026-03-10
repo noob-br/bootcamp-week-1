@@ -1,4 +1,4 @@
-# 🚀 7-Day Bootstrap — UFSC → Ivy League Level
+# 🚀 7-Day Bootstrap — UFSC 
 
 Este repositório documenta a minha **Semana 1** de preparação intensiva. O objetivo é atingir performance de elite global, unindo fundamentos matemáticos, algoritmos em baixo nível e infraestrutura Linux.
 
